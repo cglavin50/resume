@@ -7,10 +7,12 @@ experiences:
     duration: "Jul 2024 -- Present"
     location: "McLean, VA"
     bullets:
-      - "Built and maintained backend services and APIs supporting secure editing, validation, and processing of cybersecurity controls, using *Python (FastAPI)* and *TypeScript/React*"
-      - "Designed and implemented a User Management System *(Auth0, FastAPI, React)* that became the MVP for a new platform and led to its first customer adoption"
-      - "Rewrote form submission logic for a nationwide federal reporting system using .NET + SQL views and caching, eliminating timeouts and scaling to handle high-volume batch uploads"
-      - "Developed *CI/CD* deployment pipelines with *GitHub Actions* and *Docker* for both application services and infrastructure-as-code (*Terraform*) in multi-tenant environments"
+      - "Designed and implemented *Python APIs (FastApi)* for a new web-app, adding in User Management and data conversion features - leading to first customer sale"
+      - "Built out microservices-based infrastructure using *GitHub Actions CI/CD* and *Terraform IaaC* for federal client cloud migration, owning infrastructure and app-code pipeline development"
+      # - "Built and maintained backend services and APIs supporting secure editing, validation, and processing of cybersecurity controls, using *Python (FastAPI)* and *TypeScript/React*"
+      # - "Designed and implemented a User Management System *(Auth0, FastAPI, React)* that became the MVP for a new platform and led to its first customer adoption"
+      - "Rewrote form submission pages for a nationwide federal reporting system using *.NET* + *SQL* views and caching, eliminating timeouts and scaling to handle high-volume batch uploads"
+      - "Developed *CI/CD* deployment pipelines with *GitHub Actions* and *Docker* for both application services and infrastructure-as-code (*Terraform*) in multi-tenant environments (*Azure, AWS*)"
       - "Collaborated with security and compliance teams to ensure services adhered to *FedRAMP High* standards and best practices"
 
   - role: "Research Assistant"
@@ -18,8 +20,8 @@ experiences:
     duration: "Jan 2023 -- May 2024"
     location: "Washington, DC"
     bullets:
-      - "Built a *peer-to-peer* messaging system in *Go* (Libp2p), implementing end-to-end encryption and real-time communication features"
-      - "Developed network protocol analysis tools, contributing to research on secure communication systems"
+      - "Built a *peer-to-peer* messaging system in *Go* (Libp2p), implementing pubsub messaging, end-to-end encryption, and HTTPS-Connect relaying for research POC"
+      - "Researched next-generation networking protocols (ECH, HTTP3/QUIC, WebTransport) and presented findings as part of censorship-mitigation project"
 
   - role: "Software Engineer Intern"
     company: "Heimdall Data"
@@ -42,7 +44,7 @@ projects:
   #   duration: "2024"
   #   bullets:
   #     - "Designed and deployed a containerized homelab with firewall automation (UFW), IaC provisioning (*Ansible*), using *Docker* to create segmented networks and Caddy as a reverse proxy"
-  #     - "Built a monitoring and alerting stack with Prometheus, Grafana, and Discord notifications for incident response"
+      # - "Built a monitoring and alerting stack with Prometheus, Grafana, and Discord notifications for incident response"
   - name: "Slack Bot (Fitness Tracker)"
     technologies: ["Python (Flask), Docker, AWS, Terraform"]
     bullets:

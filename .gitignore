@@ -5,3 +5,4 @@
 
 # pdf is handled via gh actions
 *.pdf
+.aider*

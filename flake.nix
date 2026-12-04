@@ -25,7 +25,7 @@
       devShells.default = pkgs.mkShell {
         buildInputs = with pkgs; [
           typst
-          # tinymist
+          tinymist
           # nerd-fonts.droid-sans-mono
           font-awesome
           liberation_ttf

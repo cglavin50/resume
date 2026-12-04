@@ -1,5 +1,5 @@
 header:
-  title: "FullStack/DevOps Engineer"
+  title: "FullStack / DevOps Engineer"
 
 experiences:
   - role: "Software Developer / DevSecOps Engineer"
@@ -7,40 +7,46 @@ experiences:
     duration: "Jul 2024 -- Present"
     location: "McLean, VA"
     bullets:
-      - "Developed *FedRAMP High compliant* infrastructure for federal clients using *Terraform*, ensuring security, reliabilty, and regulatory adherence"
-      - "Built Terraform modules for Azure services (Kubernetes Service, Service Bus, Networking, CDN) accelerating delivery velocity while maintaining NIST 800-53 compliance"
-      - "Engineered *CI/CD pipelines with GitHub Actions* for multi-tenant deployments, including automated security scanning, dependency validation, and Terraform state management"
-      - "Developed cost management solution using Azure Logic Apps, Automation Accounts, and APIs to reduce cloud spending and enforce team best practices"
+      - "Developed NIST 800-53 High compliant Terraform modules for *Azure* (AKS, App Service, Networking, Service Bus), reducing provisioning time and accelerating delivery across several federal contract teams"
+      - "Engineered *CI/CD pipelines (GitHub Actions)* for cross-tenant deployments, automating infrastructure provisioning across multiple Azure environments for federal client applications"
+      - "Built production-ready application deployment pipelines for federal customers, automating *Docker* image builds, ACR promotions, App Service updates, and Angular static site releases, improving release consistency and traceability for hybrid serverless web application"
+      # - "Implemented automation for cost governance with *Azure Logic Apps* and APIs, generating actionable metrics that empowered engineering teams to monitor and optimize resource usage"
+      - "Designed *Python* backend APIs (FastAPI) for cybersecurity control visualization tool - building user management and Auth0 integrations - leading to first sale."
+
   - role: "Research Assistant"
     company: "Georgetown University SecLab"
     duration: "Jan 2023 -- May 2024"
     location: "Washington, DC"
     bullets:
-      - "Researched secure communication protocols (TCP/IP, DNS, BGP, ESNI, ECH), emphasizing network resiliency and data privacy"
-      - "Implemented a peer-to-peer messaging system in *Go (Libp2p)* with end-to-end encryption, pub/sub messaging, and request proxying"
+      - "Implemented a *peer-to-peer messaging system in Go (Libp2p)* with end-to-end encryption, pub/sub, and proxying — gaining experience with distributed systems and developer-centric protocol evaluation"
+      - "Researched secure communication protocols with a focus on fault tolerance, developer usability, and data privacy"
+
   - role: "Software Engineer Intern"
     company: "Heimdall Data"
     duration: "Aug 2023 -- Apr 2024"
     location: "Newark, CA"
     bullets:
-      - "Improved logging and caching reliability in a database proxy application with *Java*, boosting system performance and traceability"
-      - "Automated customer registration workflows with *Java*, leveraging *AWS APIs* and EC2 metadata, improving customer retention and increasing sales"
+      - "Enhanced *logging and caching* in a Java-based database proxy, reducing developer debugging effort and improving reliability"
+      - "Automated customer onboarding workflows with *AWS APIs*, streamlining setup for developers and increasing adoption"
+
   - role: "Solutions Architect Intern"
     company: "Telos Corp"
     duration: "Jun 2022 -- Oct 2022"
     location: "Ashburn, VA"
     bullets:
-      - "Automated a security scan ingestion pipeline using *Python + AWS Lambda*, integrating *Wazuh* to company compliance-automation product, enhancing near real-time security monitoring capabilities for federal clients"
+      - "Automated a security scan ingestion pipeline using *Python + AWS Lambda*, integrating *Wazuh* into compliance tooling and providing developers with real-time feedback on security posture"
 
 projects:
   - name: "Raspberry Pi Homelab"
     technologies: ["Ansible", "Docker", "Prometheus", "Grafana"]
     duration: "2024"
     bullets:
-      - "Designed and deployed a containerized homelab with firewall automation (UFW), IaC provisioning (*Ansible*), using *Docker* to create segmented networks and Caddy as a reverse proxy"
-      - "Built a monitoring and alerting stack with Prometheus, Grafana, and Discord notifications for incident response"
+      - "Provisioned a containerized homelab with *Ansible IaC* and *Docker networking* (Caddy reverse proxy), simulating developer platform engineering for multi-service environments"
+      - "Built observability pipelines (*Prometheus, Grafana, Discord notifications*) to collect metrics, track developer-like workflows, and test incident response processes"
 
 skills:
-  languages: "Python, Terraform, Typescript, Go, Bash, C#, Java"
-  technologies: "Azure, AWS, GitHub Actions"
+  languages: "Python, Go, Java, Bash, Terraform, Typescript, C#"
+  technologies: "CI/CD (GitHub Actions, Jenkins), Azure, AWS, Kubernetes, Docker, IaC (Terraform, Ansible)"
+  developer_tools: "Monitoring (Prometheus, Grafana), Static Analysis (Checkov, Terrascan), SCM (Git, GitHub), Build & Dependency Automation"
   certifications: "AWS Cloud Practitioner, Azure Fundamentals (AZ-900)"
+

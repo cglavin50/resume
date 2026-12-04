@@ -1,0 +1,55 @@
+header:
+  title: "Full Stack / DevOps Engineer"
+
+experiences:
+  - role: "Software Developer / DevSecOps Engineer"
+    company: "Easy Dynamics Corp"
+    duration: "Jul 2024 -- Present"
+    location: "McLean, VA"
+    bullets:
+      - "Built and maintained *Python (FastAPI)* and *Typescript (React)* web-app, enabling secure editing, validation, and visualization of cybersecurity controls for federal customers"
+      - "Designed a *User Management System (Auth0 + FastAPI + React)* that became the MVP for a new platform and led to its first enterprise adoption"
+      - "Developed *CI/CD pipelines (GitHub Actions)* and *Dockerized deployments* for full-stack applications and *Terraform IaC*, improving release reliability across Azure tenants"
+      - "Developed *Terraform modules* targeting *FedRAMP High* compliance, supporting multiple contract-delivery teams"
+
+  - role: "Research Assistant"
+    company: "Georgetown University SecLab"
+    duration: "Jan 2023 -- May 2024"
+    location: "Washington, DC"
+    bullets:
+      - "Developed a *peer-to-peer messaging system in Go (Libp2p)* with end-to-end encryption and pub/sub messaging for distributed communication research"
+
+  - role: "Software Engineer Intern"
+    company: "Heimdall Data"
+    duration: "Aug 2023 -- Apr 2024"
+    location: "Newark, CA"
+    bullets:
+      - "Enhanced *Java-based* database proxy caching and logging, improving performance and observability for enterprise customers"
+      - "Automated *AWS onboarding workflows* using APIs and metadata integration, reducing setup time and improving developer experience"
+
+  - role: "Solutions Architect Intern"
+    company: "Telos Corp"
+    duration: "Jun 2022 -- Oct 2022"
+    location: "Ashburn, VA"
+    bullets:
+      - "Automated a security scan ingestion pipeline using *Python + AWS Lambda*, integrating *Wazuh* into compliance tooling for real-time security insights"
+
+projects:
+  - name: "Raspberry Pi Homelab"
+    technologies: ["Ansible", "Docker", "Prometheus", "Grafana"]
+    duration: "2024"
+    bullets:
+      - "Provisioned a containerized homelab with *Ansible IaC* and *Docker networking (Caddy reverse proxy)* to simulate production-like deployments"
+      - "Built *Prometheus/Grafana observability stack* with alerting and incident notifications, testing reliability and response workflows"
+
+  - name: "Slack Fitness Tracker Bot"
+    technologies: ["Python (Flask)", "Docker", "AWS", "Terraform"]
+    duration: "2023"
+    bullets:
+      - "Created a Slack bot with leaderboards and activity tracking using *Python (Flask)* and the *Slack API*"
+
+skills:
+  languages: "Python, TypeScript, Go, Java, C#, Bash"
+  technologies: "React, Docker, GitHub Actions (CI/CD), Terraform, Azure, AWS, PostgreSQL, FastAPI, .NET"
+  developer_tools: "Monitoring (Prometheus, Grafana), SCM (Git/GitHub), Testing & Deployment Automation"
+  certifications: "AWS Cloud Practitioner, Azure Fundamentals (AZ-900)"

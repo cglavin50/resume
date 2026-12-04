@@ -10,6 +10,7 @@
 
 // #let data = yaml("data/devops.yaml")
 #let data = yaml("data/fullstack.yaml")
+// #let data = yaml("data/platform.yaml")
 
 #header(data.header.title)
 
