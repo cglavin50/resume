@@ -6,7 +6,7 @@ on:
     paths:
       - main.typ
       - components/**
-      - data/resume.yaml
+      - data/fullstack.yaml
       - flake.nix
       - flake.lock
       - .github/workflows/publish-pages.yml
@@ -47,7 +47,7 @@ jobs:
       - name: Compile published variant
         run: |
           mkdir -p site
-          nix develop --command typst compile --input variant=resume main.typ site/cooper_glavin_resume.pdf
+          nix develop --command typst compile --input variant=fullstack main.typ site/cooper_glavin_resume.pdf
 
       - name: Write pages root
         run: |
