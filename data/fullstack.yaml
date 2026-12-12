@@ -2,18 +2,27 @@ header:
   title: "Full Stack Software Engineer"
 
 experiences:
+  - role: "Full Stack Engineer"
+    company: "Citian"
+    duration: "Jan 2026 -- Present"
+    location: "Washington, DC"
+    bullets:
+      - "Built public-facing sites with *Next.js 16 (App Router)* application, leveraging *SSR* and cached components to improve *SEO* and page responsiveness"
+      - "Defined and published *AI-native SDLC standards* for ticket workstreams, code review, and delivery; built a *Go* webhook service integrating *Slack*, *GitLab*, and *Claude* so nontechnical teams could submit well-scoped feature requests and bug reports with automated routing and triage"
+      - "Led architecture and feature delivery for a flagship *TypeScript* product (*Next.js, React, Express,* *PostgreSQL*), shipping full-stack workflows from scope through deployment in a 3-engineer startup team."
+      - "Owned product workstreams end to end, meeting directly with government clients to translate ambiguous requirements into shipped features and custom integrations, then validating outcomes against user needs"
+      - "Refactored backend architecture into repository and business-logic layers, improving maintainability and testability while preserving transactional boundaries and business invariants"
+      - "Led infrastructure-as-code migration in a brownfield environment using *AWS CDK* and *OpenTofu*, implementing *Auth0* authentication and *Vercel* deployment infrastructure to pass a *SOC 2 Type 2* audit"
+
   - role: "Software Developer"
     company: "Easy Dynamics Corp"
-    duration: "Jul 2024 -- Present"
+    duration: "Jul 2024 -- Dec 2025"
     location: "McLean, VA"
     bullets:
-      - "Designed and implemented *Python APIs (FastApi)* for a new web-app, adding in User Management and data conversion features - leading to first customer sale"
-      - "Built out microservices-based infrastructure using *GitHub Actions CI/CD* and *Terraform IaaC* for federal client cloud migration, owning infrastructure and app-code pipeline development"
-      # - "Built and maintained backend services and APIs supporting secure editing, validation, and processing of cybersecurity controls, using *Python (FastAPI)* and *TypeScript/React*"
-      # - "Designed and implemented a User Management System *(Auth0, FastAPI, React)* that became the MVP for a new platform and led to its first customer adoption"
-      - "Rewrote form submission pages for a nationwide federal reporting system using *.NET* + *SQL* views and caching, eliminating timeouts and scaling to handle high-volume batch uploads"
-      - "Developed *CI/CD* deployment pipelines with *GitHub Actions* and *Docker* for both application services and infrastructure-as-code (*Terraform*) in multi-tenant environments (*Azure, AWS*)"
-      - "Collaborated with security and compliance teams to ensure services adhered to *FedRAMP High* standards and best practices"
+      - "Designed *Figma* wireframes and shipped *Python (FastAPI)* APIs for a new web application, delivering user management and data-conversion workflows that enabled its first customer sale"
+      - "Owned application and infrastructure delivery for a federal cloud migration, building microservice pipelines with *GitHub Actions, Docker,* and *Terraform* across *AWS* and *Azure*"
+      - "Reengineered *.NET* and *SQL* form-submission workflows for a nationwide federal reporting system, eliminating request timeouts and supporting high-volume batch uploads"
+      - "Partnered with security and compliance teams to deliver services aligned with *FedRAMP High* requirements"
 
   - role: "Research Assistant"
     company: "Georgetown University"
@@ -50,8 +59,8 @@ projects:
     bullets:
       - "Created a fitness tracker bot with leaderboards and activity logs using *Python (Flask)*, leveraging the Slack API"
       - "Provisioned *AWS* VPC and Lightsail Instance with Terraform and deployed with Docker"
- 
+
 skills:
-  languages: "TypeScript, Python, C# (.NET), Java, Go, Bash"
-  technologies: "React, Node.js, Docker, AWS, Azure, PostgreSQL"
+  languages: "TypeScript, Go, Python, Java, C# (.NET), HCL"
+  technologies: "React, Next.js, Node.js, Express, PostgreSQL, GitLab, GitHub Actions, Docker, AWS (CDK), OpenTofu, Auth0, Vercel, Azure"
   certifications: "AWS Cloud Practitioner, Azure Fundamentals (AZ-900)"

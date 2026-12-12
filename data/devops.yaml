@@ -11,7 +11,7 @@ experiences:
       - "Engineered *CI/CD pipelines (GitHub Actions)* for cross-tenant deployments, automating infrastructure provisioning across multiple Azure environments for federal client applications"
       - "Built production-ready application deployment pipelines for federal customers, automating *Docker* image builds, ACR promotions, App Service updates, and Angular static site releases, improving release consistency and traceability for hybrid serverless web application"
       # - "Implemented automation for cost governance with *Azure Logic Apps* and APIs, generating actionable metrics that empowered engineering teams to monitor and optimize resource usage"
-      - "Designed *Python* backend APIs (FastAPI) for cybersecurity control visualization tool - building user management and Auth0 integrations - leading to first sale."
+      - "Designed *Python* backend APIs (FastAPI) for cybersecurity control visualization tool - building user management and Auth0 integrations - leading to first sale"
 
   - role: "Research Assistant"
     company: "Georgetown University SecLab"
@@ -49,4 +49,3 @@ skills:
   technologies: "CI/CD (GitHub Actions, Jenkins), Azure, AWS, Kubernetes, Docker, IaC (Terraform, Ansible)"
   developer_tools: "Monitoring (Prometheus, Grafana), Static Analysis (Checkov, Terrascan), SCM (Git, GitHub), Build & Dependency Automation"
   certifications: "AWS Cloud Practitioner, Azure Fundamentals (AZ-900)"
-

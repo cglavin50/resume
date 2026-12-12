@@ -1,0 +1,68 @@
+header:
+  title: "Full Stack Software Engineer"
+
+experiences:
+  - role: "Full Stack Engineer"
+    company: "Citian"
+    duration: "Jan 2026 -- Present"
+    location: "Washington, DC"
+    bullets:
+      - "Led system design and development of a flagship full-stack application using *TypeScript, Next.js, React, and Express*, owning REST API architecture and frontend feature development within a 3-engineer team."
+      - "Owned a backend architecture refactor, introducing dedicated repository and business logic layers to improve separation of concerns, testability, and support for dependency mocking while maintaining transactional boundaries and business invariants."
+      - "Designed *PostgreSQL* schemas and developed database-backed application functionality using handwritten *SQL*, implementing business logic including notification routing and transaction management."
+      - "Established automated testing with *Vitest* unit tests and *Playwright* end-to-end tests, enforcing code coverage requirements through CI/CD pipelines."
+      - "Led infrastructure-as-code migration in an existing environment using *AWS CDK* and *OpenTofu*, implementing authentication and deployment infrastructure to support *SOC 2 Type 2* compliance."
+
+  - role: "Software Developer"
+    company: "Easy Dynamics Corp"
+    duration: "Jul 2024 -- Dec 2025"
+    location: "McLean, VA"
+    bullets:
+      - "Designed and implemented *Python REST APIs (FastAPI)* for a new web application, delivering user management and data conversion capabilities that enabled the product's first customer sale."
+      - "Developed CI/CD and infrastructure-as-code pipelines using *GitHub Actions* and *Terraform* to deploy microservices in a federal cloud migration, owning application and infrastructure deployment workflows."
+      # - "Built and maintained backend services and APIs supporting secure editing, validation, and processing of cybersecurity controls, using *Python (FastAPI)* and *TypeScript/React*"
+      # - "Designed and implemented a User Management System *(Auth0, FastAPI, React)* that became the MVP for a new platform and led to its first customer adoption"
+      - "Reengineered * .NET* form submission workflows using *SQL* views and caching, eliminating request timeouts and improving scalability for high-volume batch uploads across a nationwide federal reporting system."
+      - "Developed *CI/CD* deployment pipelines with *GitHub Actions* and *Docker* for application services and infrastructure-as-code (*Terraform*) across multi-tenant *Azure* and *AWS* environments."
+      - "Collaborated with security and compliance teams to implement secure application and infrastructure configurations aligned with *FedRAMP High* requirements."
+
+  - role: "Research Assistant"
+    company: "Georgetown University"
+    duration: "Jan 2023 -- May 2024"
+    location: "Washington, DC"
+    bullets:
+      - "Developed a *peer-to-peer* messaging system in *Go* using libp2p, implementing publish-subscribe messaging, end-to-end encryption, and HTTP CONNECT-based relaying."
+      - "Researched next-generation networking protocols (ECH, HTTP/3/QUIC, WebTransport) and presented findings as part of a censorship-mitigation project."
+
+  - role: "Software Engineer Intern"
+    company: "Heimdall Data"
+    duration: "Aug 2023 -- Apr 2024"
+    location: "Newark, CA"
+    bullets:
+      - "Developed *Java* APIs and *Angular* frontend components to automate AWS Marketplace registration workflows, contributing to increased customer retention and private product sales."
+      - "Improved logging and query caching in a *JDBC database proxy*, increasing reliability and query performance."
+
+  - role: "Solutions Architect Intern"
+    company: "Telos Corp"
+    duration: "Jun 2022 -- Oct 2022"
+    location: "Ashburn, VA"
+    bullets:
+      - "Automated a security ingestion pipeline using *Python* and *AWS Lambda*, adding Wazuh support to a risk and compliance automation platform."
+
+# projects:
+#   # - name: "Raspberry Pi Homelab"
+#   #   technologies: ["Ansible", "Docker", "Prometheus", "Grafana"]
+#   #   duration: "2024"
+#   #   bullets:
+#   #     - "Designed and deployed a containerized homelab with firewall automation (UFW), IaC provisioning (*Ansible*), using *Docker* to create segmented networks and Caddy as a reverse proxy"
+#       # - "Built a monitoring and alerting stack with Prometheus, Grafana, and Discord notifications for incident response"
+#   - name: "Slack Bot (Fitness Tracker)"
+#     technologies: ["Python (Flask), Docker, AWS, Terraform"]
+#     bullets:
+#       - "Created a fitness tracker bot with leaderboards and activity logs using *Python (Flask)*, leveraging the Slack API"
+#       - "Provisioned *AWS* VPC and Lightsail Instance with Terraform and deployed with Docker"
+
+skills:
+  languages: "TypeScript, JavaScript, Go, Python, Java, C# (.NET), HCL"
+  technologies: "React, Next.js, Node.js, Express, FastAPI, Angular, REST APIs, Microservices, PostgreSQL, SQL, Liquibase, Vitest, Playwright, Docker, AWS (CDK), Azure, Terraform, OpenTofu, GitHub Actions, Auth0, Vercel"
+  certifications: "AWS Cloud Practitioner, Azure Fundamentals (AZ-900)"

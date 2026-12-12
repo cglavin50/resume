@@ -1,0 +1,65 @@
+header:
+  title: "Full Stack Software Engineer"
+
+experiences:
+  - role: "Full Stack Engineer"
+    company: "Citian"
+    duration: "Jan 2026 -- Present"
+    location: "Washington, DC"
+    bullets:
+      - "Own architecture and feature delivery for a flagship *TypeScript* product (*Next.js, React, Node/Express, PostgreSQL*) in a 3-engineer startup, turning ambiguous client needs into scoped milestones, backend APIs, React workflows, deployments, and validation"
+      - "Built an intake and triage platform in *Go* integrating *Slack, GitLab,* and *Claude*, giving nontechnical stakeholders a clear path to submit well-scoped feature requests and bug reports"
+      - "Refactored backend into repository and business-logic layers, preserving transactional boundaries while improving testability, dependency mocking, and maintainability for faster product iteration"
+      - "Led customer-facing roadmap workstreams end to end, meeting directly with government clients, weighing technical and business tradeoffs, and shipping custom integrations against user needs"
+      - "Led brownfield infrastructure-as-code migration with *AWS CDK* and *OpenTofu*, implementing *Auth0* authentication and *Vercel* deployment infrastructure to pass a *SOC 2 Type 2* audit"
+
+  - role: "Software Developer"
+    company: "Easy Dynamics Corp"
+    duration: "Jul 2024 -- Dec 2025"
+    location: "McLean, VA"
+    bullets:
+      - "Designed and shipped *Python (FastAPI)* APIs for a new web application, delivering user management and data-conversion workflows that enabled its first customer sale"
+      - "Owned application and infrastructure delivery for a federal cloud migration, building microservice pipelines with *GitHub Actions, Docker,* and *Terraform* across *AWS* and *Azure*"
+      - "Reengineered *.NET* and *SQL* form-submission workflows for a nationwide federal reporting system, eliminating request timeouts and supporting high-volume batch uploads"
+      - "Partnered with security and compliance teams to deliver services aligned with *FedRAMP High* requirements"
+
+  - role: "Research Assistant"
+    company: "Georgetown University"
+    duration: "Jan 2023 -- May 2024"
+    location: "Washington, DC"
+    bullets:
+      - "Built a *peer-to-peer* messaging system in *Go* (Libp2p), implementing pubsub messaging, end-to-end encryption, and HTTPS-Connect relaying for research POC"
+      - "Researched next-generation networking protocols (ECH, HTTP3/QUIC, WebTransport) and presented findings as part of censorship-mitigation project"
+
+  - role: "Software Engineer Intern"
+    company: "Heimdall Data"
+    duration: "Aug 2023 -- Apr 2024"
+    location: "Newark, CA"
+    bullets:
+      - "Automated *AWS* marketplace registration workflows, designing *Java* APIs, Angular frontend, and AWS metadata - increasing customer retention and private product sales"
+      - "Improved logging and query caching in a *JDBC database proxy*, boosting reliability and performance"
+
+  - role: "Solutions Architect Intern"
+    company: "Telos Corp"
+    duration: "Jun 2022 -- Oct 2022"
+    location: "Ashburn, VA"
+    bullets:
+      - "Automated security ingestion pipeline with *Python + AWS Lambda*, adding Wazuh support for risk and compliance automation platform"
+
+# projects:
+#   # - name: "Raspberry Pi Homelab"
+#   #   technologies: ["Ansible", "Docker", "Prometheus", "Grafana"]
+#   #   duration: "2024"
+#   #   bullets:
+#   #     - "Designed and deployed a containerized homelab with firewall automation (UFW), IaC provisioning (*Ansible*), using *Docker* to create segmented networks and Caddy as a reverse proxy"
+#       # - "Built a monitoring and alerting stack with Prometheus, Grafana, and Discord notifications for incident response"
+#   - name: "Slack Bot (Fitness Tracker)"
+#     technologies: ["Python (Flask), Docker, AWS, Terraform"]
+#     bullets:
+#       - "Created a fitness tracker bot with leaderboards and activity logs using *Python (Flask)*, leveraging the Slack API"
+#       - "Provisioned *AWS* VPC and Lightsail Instance with Terraform and deployed with Docker"
+
+skills:
+  languages: "TypeScript, JavaScript, Go, Python, Java, C# (.NET), HCL"
+  technologies: "React, Next.js, Node.js, Express, REST APIs, PostgreSQL, SQL, GitLab, GitHub Actions, Docker, AWS (CDK), OpenTofu, Auth0, Vercel, Azure"
+  certifications: "AWS Cloud Practitioner, Azure Fundamentals (AZ-900)"

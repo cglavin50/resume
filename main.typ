@@ -1,18 +1,17 @@
 #import "components/header.typ": *
 #import "components/experience.typ": *
-#import "components/education.typ": *
+#import "components/education-skills.typ": *
 #import "components/projects.typ": *
-#import "components/skills.typ": *
 
 #set page("us-letter", margin: 0.5in)
 #set par(leading: 0.5em)
-#set text(font: "Liberation Sans")
+#set text(font: "Liberation Sans", size: 10pt)
 
-// #let data = yaml("data/devops.yaml")
-#let data = yaml("data/fullstack.yaml")
-// #let data = yaml("data/platform.yaml")
+#let variant = sys.inputs.at("variant", default: "fullstack")
+#let data = yaml("data/" + variant + ".yaml")
 
 #header(data.header.title)
+#v(-0.4em)
 
 #experience-section(
   ..data.experiences.map(exp => experience-entry(
@@ -24,17 +23,15 @@
     exp.bullets.map(bullet => eval("[" + bullet + "]")),
   )),
 )
-#education-section()
+// #projects-section(
+//   ..data.projects.map(proj => project-entry(
+//     proj.name,
+//     proj.technologies,
+//     proj.bullets.map(p => eval("[" + p + "]")),
+//   )),
+// )
 
-#projects-section(
-  ..data.projects.map(proj => project-entry(
-    proj.name,
-    proj.technologies,
-    proj.bullets.map(p => eval("[" + p + "]")),
-  )),
-)
-
-#skills-section(
+#education-skills-section(
   languages: data.skills.languages,
   technologies: data.skills.technologies,
   certifications: data.skills.certifications,

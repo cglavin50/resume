@@ -1,0 +1,84 @@
+name: Publish Resume to Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - main.typ
+      - components/**
+      - data/resume.yaml
+      - flake.nix
+      - flake.lock
+      - .github/workflows/publish-pages.yml
+  pull_request:
+    branches: [main]
+    paths:
+      - main.typ
+      - components/**
+      - data/resume.yaml
+      - flake.nix
+      - flake.lock
+      - .github/workflows/publish-pages.yml
+  # Allow manual triggering
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Nix devShell (flake)
+        uses: cachix/install-nix-action@v25
+        with:
+          nix_path: nixpkgs=channel:nixos-unstable
+
+      - name: Compile published variant
+        run: |
+          mkdir -p site
+          nix develop --command typst compile --input variant=resume main.typ site/cooper_glavin_resume.pdf
+
+      - name: Write pages root
+        run: |
+          cat > site/index.html <<'EOF'
+          <!DOCTYPE html>
+          <html lang="en">
+          <head>
+            <meta charset="utf-8">
+            <meta http-equiv="refresh" content="0; url=cooper_glavin_resume.pdf">
+            <title>Cooper Glavin Resume</title>
+          </head>
+          <body>
+            <p>Redirecting to the resume PDF, or <a href="cooper_glavin_resume.pdf">open it directly</a>.</p>
+          </body>
+          </html>
+          EOF
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
