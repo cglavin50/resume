@@ -7,12 +7,11 @@ experiences:
     duration: "Jan 2026 -- Present"
     location: "Washington, DC"
     bullets:
-      - "Built public-facing sites with *Next.js 16 (App Router)* application, leveraging *SSR* and cached components to improve *SEO* and page responsiveness"
-      - "Defined and published *AI-native SDLC standards* for ticket workstreams, code review, and delivery; built a *Go* webhook service integrating *Slack*, *GitLab*, and *Claude* so nontechnical teams could submit well-scoped feature requests and bug reports with automated routing and triage"
-      - "Led architecture and feature delivery for a flagship *TypeScript* product (*Next.js, React, Express,* *PostgreSQL*), shipping full-stack workflows from scope through deployment in a 3-engineer startup team."
-      - "Owned product workstreams end to end, meeting directly with government clients to translate ambiguous requirements into shipped features and custom integrations, then validating outcomes against user needs"
-      - "Refactored backend architecture into repository and business-logic layers, improving maintainability and testability while preserving transactional boundaries and business invariants"
+      - "Led architecture and feature delivery for a flagship *TypeScript* product *(Next.js, React, Express, PostgreSQL)*, shipping full-stack workflows from scope through deployment in a 3-engineer startup team."
+      - "Defined *AI-native SDLC standards* for ticket workstreams, code review, and delivery; built a *Go* webhook service integrating *Slack*, *GitLab*, and *Claude* so improving ticket resolution time and visibility for non-technical stakeholders"
+      - "Owned product workstreams end to end, working with clients to gether requirements and build projects/features that directly matched their needs leading to multiple contract renewals"
       - "Led infrastructure-as-code migration in a brownfield environment using *AWS CDK* and *OpenTofu*, implementing *Auth0* authentication and *Vercel* deployment infrastructure to pass a *SOC 2 Type 2* audit"
+      - "Built and socialized internal database migration tooling leveraging *Liquibase*, empowering fullstack engineers to partner with data engineers leading to faster and more confident development"
 
   - role: "Software Developer"
     company: "Easy Dynamics Corp"
